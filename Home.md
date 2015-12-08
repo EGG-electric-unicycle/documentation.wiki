@@ -1,8 +1,9 @@
 Welcome to the **Generic Electric Unicycle** project!
 
-With this project we plan to make an OpenSource firmware to run on the cheap [Generic Electric Unicycles](Generic Electric Unicycles).
+With this project we plan to make an **OpenSource firmware** for the cheap [Generic Electric Unicycles](Generic Electric Unicycles).
 
 Links:
+* [Technical documentation about Generic Electric Unicycles](Generic Electric Unicycles)
 * [Forum message for development discussion](http://forum.electricunicycle.org/topic/1109-firmware/)
 * [Github with the firmware, documentation and others sources](https://github.com/generic-electric-unicycle)
 * [List of suggestions, issues for the firmware](https://github.com/generic-electric-unicycle/firmware/issues)
