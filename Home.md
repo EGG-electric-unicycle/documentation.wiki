@@ -18,12 +18,3 @@ Generic Electric Unicycles (Generic EUC) are the cheapest electric unicycles tha
 Experienced EUC users on Forum www.electricunicycle.org usually recommend generic EUC for new users so they can learn and find their specific needs. Later they can buy other more powerful and expensive ones that can fit their needs.
 
 Please continue to read more on this page: [Generic Electric Unicycles](Generic Electric Unicycles)
-
----------------------------------------------
-[Controller](Controllers)
-
-[MPU6050](MPU6050)
-
-[STM32F10x](STM32F10x)
-
-[JTAG / SWD(SerialWireDebug)](JTAGSWD)
