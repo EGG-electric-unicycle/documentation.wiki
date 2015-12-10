@@ -1,9 +1,10 @@
 Welcome to the **Generic Electric Unicycle** project!
 
-With this project we plan to make an **OpenSource firmware** for the cheap [Generic Electric Unicycles](Generic Electric Unicycles).
+With this project we plan to make an **OpenSource firmware** for the cheap [Generic Electric Unicycles](Generic Electric Unicycles) (Generic EUC).
 
 Links:
-* [Technical documentation about Generic Electric Unicycles](Generic Electric Unicycles)
+* [Technical documentation about Generic EUC](Generic-Electric-Unicycles)
+* [Documentation about upgrades/mods to the Generic EUC](Generic-Electric-Unicycle-upgrade-modding)
 * [Forum message for development discussion](http://forum.electricunicycle.org/topic/1109-firmware/)
 * [Github with the firmware, documentation and others sources](https://github.com/generic-electric-unicycle)
 * [List of suggestions, issues for the firmware](https://github.com/generic-electric-unicycle/firmware/issues)
@@ -18,4 +19,4 @@ Generic Electric Unicycles (Generic EUC) are the cheapest electric unicycles tha
 
 Experienced EUC users on Forum www.electricunicycle.org usually recommend generic EUC for new users so they can learn and find their specific needs. Later they can buy other more powerful and expensive ones that can fit their needs.
 
-Please continue to read more on this page: [Generic Electric Unicycles](Generic Electric Unicycles)
+Please continue to read more on this page: [Generic Electric Unicycles](Generic-Electric-Unicycles)
