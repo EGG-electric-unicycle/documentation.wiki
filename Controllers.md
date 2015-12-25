@@ -8,7 +8,7 @@ The generic EUC controller electronic board is mainly composed of:
 Picture of a EUC controller electronic board:
 ![](https://raw.githubusercontent.com/generic-electric-unicycle/documentation/master/images/controller/generic_b/DSC01730.JPG.b9f36f1ddf970ed10bfcb0ea8882c24d.JPG)
 
-[MicroWorks 18km/h controller board](MicroWorks 18km/h controller board)
+[MicroWorks 18m/h controller board](https://github.com/generic-electric-unicycle/documentation/wiki/MicroWorks-18km-h-controller-board)
 
 See more picture here: https://github.com/generic-electric-unicycle/documentation/tree/master/images/controller
 
