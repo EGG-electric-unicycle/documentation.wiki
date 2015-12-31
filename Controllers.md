@@ -20,7 +20,7 @@ Phase 1 and hall signal at high speed:
 
 ![](https://raw.githubusercontent.com/generic-electric-unicycle/documentation/master/phase_and_hall-high_speed.bmp)
 
-When the wheel is stopped, the duty-cycle is 50% and the signals are in phase for the 3 phases.
+When the wheel is stopped, the duty-cycle is 50%, the signals are in phase for the 3 phases and the frequency is 15.6khz.
 
 Phase 1 and phase 2 with wheel stopped:
 
@@ -30,7 +30,15 @@ Phase 1 and phase 2 with wheel stopped:
 
 ![](https://raw.githubusercontent.com/generic-electric-unicycle/documentation/master/phase_1_and_phase_3-wheel_stopped.bmp)
 
+The wheel rotates left if duty-cycle lower than 50% and right if is higher.
 
+Wheel rotating left:
+
+![](https://raw.githubusercontent.com/generic-electric-unicycle/documentation/master/phase_1_and_phase_2-wheel_rotating_left.bmp)
+
+Wheel rotating right:
+
+![](https://raw.githubusercontent.com/generic-electric-unicycle/documentation/master/phase_1_and_phase_2-wheel_rotating_right.bmp)
 ----
 
 Please see [MicroWorks 18m/h controller board](https://github.com/generic-electric-unicycle/documentation/wiki/MicroWorks-18km-h-controller-board) page were we are documenting the technical details.
