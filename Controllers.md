@@ -39,6 +39,23 @@ Wheel rotating left:
 Wheel rotating right:
 
 ![](https://raw.githubusercontent.com/generic-electric-unicycle/documentation/master/phase_1_and_phase_2-wheel_rotating_right.bmp)
+
+Hall sensors signals:
+
+![](https://raw.githubusercontent.com/generic-electric-unicycle/documentation/master/hall_1_and_hall_2-01.bmp)
+
+![](https://raw.githubusercontent.com/generic-electric-unicycle/documentation/master/hall_1_and_hall_2-02.bmp)
+
+Phase 1 and hall sensors signals:
+
+![](https://raw.githubusercontent.com/generic-electric-unicycle/documentation/master/phase_1_and_BEMF_1-01.bmp)
+
+![](https://raw.githubusercontent.com/generic-electric-unicycle/documentation/master/phase_1_and_BEMF_1-02.bmp)
+
+![](https://raw.githubusercontent.com/generic-electric-unicycle/documentation/master/phase_1_and_BEMF_1-03.bmp)
+
+![](https://raw.githubusercontent.com/generic-electric-unicycle/documentation/master/phase_1_and_BEMF_1-06.bmp)
+
 ----
 
 Please see [MicroWorks 18m/h controller board](https://github.com/generic-electric-unicycle/documentation/wiki/MicroWorks-18km-h-controller-board) page were we are documenting the technical details.
