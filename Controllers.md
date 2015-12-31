@@ -54,7 +54,7 @@ Phase 1 and hall sensors signals:
 
 ![](https://raw.githubusercontent.com/generic-electric-unicycle/documentation/master/phase_1_and_BEMF_1-03.bmp)
 
-![](https://raw.githubusercontent.com/generic-electric-unicycle/documentation/master/phase_1_and_BEMF_1-06.bmp)
+![](https://raw.githubusercontent.com/generic-electric-unicycle/documentation/master/phase_1_and_BEMF_1-04.bmp)
 
 ----
 
