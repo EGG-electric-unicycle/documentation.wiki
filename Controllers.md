@@ -10,19 +10,19 @@ Picture of a EUC controller electronic board:
 
 ## Pictures of electrical signals
 
-Seems there are 2 different ways to control the motor - one for low speed and other for higher speed.
+Seems there are 2 different ways to control the motor - one for low speed up to medium speed and other for higher speed.
 
-Phase 1 and hall signal at low speed:
+Yellow: phase 1, blue: hall sensor signal. Low speed:
 
 ![](https://raw.githubusercontent.com/generic-electric-unicycle/documentation/master/phase_and_hall-low_speed.bmp)
 
-Phase 1 and hall signal at high speed:
+Yellow: phase 1, blue: hall sensor signal. High speed:
 
 ![](https://raw.githubusercontent.com/generic-electric-unicycle/documentation/master/phase_and_hall-high_speed.bmp)
 
 When the wheel is stopped, the duty-cycle is 50%, the signals are in phase for the 3 phases and the frequency is 15.6khz.
 
-Phase 1 and phase 2 with wheel stopped:
+Yellow: phase 1, blue: phase 2. Motor stopped:
 
 ![](https://raw.githubusercontent.com/generic-electric-unicycle/documentation/master/phase_1_and_phase_2-wheel_stopped-01.bmp)
 
@@ -30,13 +30,13 @@ Phase 1 and phase 2 with wheel stopped:
 
 ![](https://raw.githubusercontent.com/generic-electric-unicycle/documentation/master/phase_1_and_phase_3-wheel_stopped.bmp)
 
-The wheel rotates left if duty-cycle lower than 50% and right if is higher.
+The motor rotates to left if duty-cycle lower than 50% and rotates to right if is higher.
 
-Wheel rotating left:
+Yellow: phase 1, blue: phase 2. Wheel rotating left:
 
 ![](https://raw.githubusercontent.com/generic-electric-unicycle/documentation/master/phase_1_and_phase_2-wheel_rotating_left.bmp)
 
-Wheel rotating right:
+Yellow: phase 1, blue: phase 2. Wheel rotating right:
 
 ![](https://raw.githubusercontent.com/generic-electric-unicycle/documentation/master/phase_1_and_phase_2-wheel_rotating_right.bmp)
 
