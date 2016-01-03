@@ -20,6 +20,6 @@ Technical details
 ---------------------------------------------
 The generic EUC are mostly composed by:
 * [motor wheel](Motor): the motor is on the center of the wheel
-* battery pack: the battery pack also includes the BMS electronic board 
+* [battery pack](Battery): the battery pack also includes the BMS electronic board 
 * [controller electronic board](Controllers): this board is "the brain"
 * mechanic parts: parts like the pedals, etc.
