@@ -12,15 +12,15 @@ Picture of a EUC controller electronic board:
 
 Seems there are 2 different ways to control the motor - one for low speed up to medium speed and other for higher speed. The 1st way seems specific to this application were a motor may work at very low speeds and even stopped. The 2nd way seems to be the standard 6 steps trapezoidal control.
 
-Yellow: phase 1, blue: hall sensor signal. Low to medium speed:
+1st way, low to medium speed: yellow: phase 1, blue: hall sensor signal.
 
 ![](https://raw.githubusercontent.com/generic-electric-unicycle/documentation/master/phase_and_hall-low_speed.bmp)
 
-Yellow: phase 1, blue: hall sensor signal. High speed (6 steps trapezoidal control):
+2nd way, high speed: yellow: phase 1, blue: hall sensor signal.
 
 ![](https://raw.githubusercontent.com/generic-electric-unicycle/documentation/master/phase_and_hall-high_speed.bmp)
 
-When the wheel is stopped, there is a square (duty-cycle is 50%) on all the 3 phases (the signals are in phase) and the frequency is 15.625khz.
+On the 1st way, when the wheel is stopped, there is a square (duty-cycle is 50%) on all the 3 phases (the signals are in phase) and the frequency is 15.625khz.
 
 Yellow: phase 1, blue: phase 2. Motor stopped:
 
