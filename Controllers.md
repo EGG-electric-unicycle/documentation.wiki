@@ -10,7 +10,7 @@ Picture of a EUC controller electronic board:
 
 ## Pictures of electrical signals
 
-Seems there are 2 different ways to control the motor - one for low speed up to medium speed and other for higher speed.
+Seems there are 2 different ways to control the motor - one for low speed up to medium speed and other for higher speed. The 1st way seems specific to this application were a motor may work at very low speeds and even stopped. The 2nd way seems to be the standard 6 steps trapezoidal control.
 
 Yellow: phase 1, blue: hall sensor signal. Low to medium speed:
 
