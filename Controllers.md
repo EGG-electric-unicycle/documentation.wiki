@@ -30,9 +30,19 @@ Yellow: phase 1, blue: phase 2. Motor stopped:
 
 ![](https://raw.githubusercontent.com/generic-electric-unicycle/documentation/master/phase_1_and_phase_3-wheel_stopped.bmp)
 
-When the motor rotates, on phase keeps the duty-cycle at 50% and the other 2 phases have duty-cycle higher and lower than 50%. That 2 phases have inverted duty-cycle value, like if one have 25% duty-cycle, the other have 75%. The PWM signals seems to be center aligned. This signals seems to change, maybe using 6 steps by following the hall sensors signals.
+When the motor rotates, one phase keeps the duty-cycle at 50% and the other 2 phases have duty-cycle higher and lower than 50%. That 2 phases have inverted duty-cycle value, like if one have 25% duty-cycle, the other have 75%. The PWM signals seems to be center aligned. This signals seems to change, maybe using 6 steps by following the hall sensors signals.
+
+Yellow: phase 1 signal with 10% duty-cycle, blue: phase 2 with 50% duty-cycle.
 
 ![](https://github.com/generic-electric-unicycle/documentation/raw/master/yellow_phase1-10_duty_cycle--blue_phase2-50_duty_cycle.jpg)
+
+Yellow: phase 1 signal with 10% duty-cycle, blue: phase 2 with 90% duty-cycle.
+
+![](https://github.com/generic-electric-unicycle/documentation/raw/master/yellow_phase1-10_duty_cycle--blue_phase2-90_duty_cycle.jpg)
+
+Yellow: phase 1 signal with 25% duty-cycle, blue: phase 2 with 75% duty-cycle.
+
+![](https://github.com/generic-electric-unicycle/documentation/raw/master/yellow_phase1-25_duty_cycle--blue_phase2-75_duty_cycle.jpg)
 
 ----
 
