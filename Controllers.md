@@ -30,31 +30,9 @@ Yellow: phase 1, blue: phase 2. Motor stopped:
 
 ![](https://raw.githubusercontent.com/generic-electric-unicycle/documentation/master/phase_1_and_phase_3-wheel_stopped.bmp)
 
-The motor rotates to left if duty-cycle lower than 50% and rotates to right if is higher.
+When the motor rotates, on phase keeps the duty-cycle at 50% and the other 2 phases have duty-cycle higher and lower than 50%. That 2 phases have inverted duty-cycle value, like if one have 25% duty-cycle, the other have 75%. The PWM signals seems to be center aligned. This signals seems to change, maybe using 6 steps by following the hall sensors signals.
 
-Yellow: phase 1, blue: phase 2. Wheel rotating left:
-
-![](https://raw.githubusercontent.com/generic-electric-unicycle/documentation/master/phase_1_and_phase_2-wheel_rotating_left.bmp)
-
-Yellow: phase 1, blue: phase 2. Wheel rotating right:
-
-![](https://raw.githubusercontent.com/generic-electric-unicycle/documentation/master/phase_1_and_phase_2-wheel_rotating_right.bmp)
-
-Yellow: hall sensor 1, blue: hall sensor 2 (signals before the low pass hardware filter):
-
-![](https://raw.githubusercontent.com/generic-electric-unicycle/documentation/master/hall_1_and_hall_2-01.bmp)
-
-![](https://raw.githubusercontent.com/generic-electric-unicycle/documentation/master/hall_1_and_hall_2-02.bmp)
-
-Yellow: phase 1, blue: BEMF signal 1:
-
-![](https://raw.githubusercontent.com/generic-electric-unicycle/documentation/master/phase_1_and_BEMF_1-01.bmp)
-
-![](https://raw.githubusercontent.com/generic-electric-unicycle/documentation/master/phase_1_and_BEMF_1-02.bmp)
-
-![](https://raw.githubusercontent.com/generic-electric-unicycle/documentation/master/phase_1_and_BEMF_1-03.bmp)
-
-![](https://raw.githubusercontent.com/generic-electric-unicycle/documentation/master/phase_1_and_BEMF_1-04.bmp)
+![](https://github.com/generic-electric-unicycle/documentation/raw/master/yellow_phase1-10_duty_cycle--blue_phase2-50_duty_cycle.jpg)
 
 ----
 
