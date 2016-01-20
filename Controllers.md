@@ -44,6 +44,16 @@ Yellow: phase 1 signal with 25% duty-cycle, blue: phase 2 with 75% duty-cycle.
 
 ![](https://github.com/generic-electric-unicycle/documentation/raw/master/yellow_phase1-25_duty_cycle--blue_phase2-75_duty_cycle.jpg)
 
+The change from 1st to 2nd way to control the motor seems to happen when the transition of hall sensors signal are about 10ms period (at about 8.7km/h speed):
+
+![](https://raw.githubusercontent.com/generic-electric-unicycle/documentation/master/control_method_change_speed-01.bmp)
+
+![](https://raw.githubusercontent.com/generic-electric-unicycle/documentation/master/control_method_change_speed-02.bmp)
+
+![](https://raw.githubusercontent.com/generic-electric-unicycle/documentation/master/control_method_change_speed-03.bmp)
+
+![](https://raw.githubusercontent.com/generic-electric-unicycle/documentation/master/control_method_change_speed-04.bmp)
+
 ----
 
 Please see [MicroWorks 18m/h controller board](https://github.com/generic-electric-unicycle/documentation/wiki/MicroWorks-18km-h-controller-board) page were we are documenting the technical details.
