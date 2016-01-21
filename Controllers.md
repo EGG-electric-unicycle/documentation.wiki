@@ -54,6 +54,10 @@ The change from 1st to 2nd way to control the motor seems to happen when the tra
 
 ![](https://raw.githubusercontent.com/generic-electric-unicycle/documentation/master/control_method_change_speed-04.bmp)
 
+![](https://raw.githubusercontent.com/generic-electric-unicycle/documentation/master/control_method_change_speed-05.bmp)
+
+![](https://raw.githubusercontent.com/generic-electric-unicycle/documentation/master/control_method_change_speed-06.bmp)
+
 ----
 
 Please see [MicroWorks 18m/h controller board](https://github.com/generic-electric-unicycle/documentation/wiki/MicroWorks-18km-h-controller-board) page were we are documenting the technical details.
