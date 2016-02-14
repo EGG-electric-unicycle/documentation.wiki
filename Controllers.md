@@ -8,6 +8,8 @@ The generic EUC controller electronic board is mainly composed of:
 Picture of a EUC controller electronic board:
 ![](https://raw.githubusercontent.com/generic-electric-unicycle/documentation/master/images/controller/generic_b/DSC01730.JPG.b9f36f1ddf970ed10bfcb0ea8882c24d.JPG)
 
+See also information about [other generic EUC with GD32F130 microcontroller](Generic-EUC---GD32F130-microcontroller).
+
 ## Pictures of electrical signals
 
 Seems there are 2 different ways to control the motor - one for low speed up to medium speed and other for higher speed. The 1st way seems specific to this application were a motor may work at very low speeds and even stopped. The 2nd way seems to be the standard 6 steps trapezoidal control.
