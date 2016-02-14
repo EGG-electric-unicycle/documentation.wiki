@@ -6,5 +6,10 @@ The board uses [GD32F130 microcontroller](http://www.gigadevice.com/product-cate
 
 ![](https://raw.githubusercontent.com/generic-electric-unicycle/documentation/master/Generic_EUC-2016.01/generic_EUC-2016.01-01.jpg)
 
+![](https://raw.githubusercontent.com/generic-electric-unicycle/documentation/master/Generic_EUC-2016.01/generic_EUC-2016.01-02.jpg)
+
+![](https://raw.githubusercontent.com/generic-electric-unicycle/documentation/master/Generic_EUC-2016.01/generic_EUC-2016.01-03.jpg)
+
+![](https://raw.githubusercontent.com/generic-electric-unicycle/documentation/master/Generic_EUC-2016.01/generic_EUC-2016.01-04.jpg)
 
 Also the board have a 4 pin header for "F_WRITE" and another for "DEBUG" that I bet is the serial port connection!!! There is no data out on the debug port while the firmware is running.
