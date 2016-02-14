@@ -16,20 +16,24 @@ Also the board have a 4 pin header for "F_WRITE" and another for "DEBUG" that I 
 
 ## Pictures of electrical signals
 
-https://raw.githubusercontent.com/generic-electric-unicycle/documentation/master/Generic_EUC-2016.01/generic_EUC-2016.01-osci_01.bmp
+Yellow: hall sensor signal. Blue: motor phase 1 signal. The motor was running at a "high speed". The duty-cycle of the PWM signal were almost 95%:
 
-https://raw.githubusercontent.com/generic-electric-unicycle/documentation/master/Generic_EUC-2016.01/generic_EUC-2016.01-osci_02.bmp
+![](https://raw.githubusercontent.com/generic-electric-unicycle/documentation/master/Generic_EUC-2016.01/generic_EUC-2016.01-osci_01.bmp)
 
-https://raw.githubusercontent.com/generic-electric-unicycle/documentation/master/Generic_EUC-2016.01/generic_EUC-2016.01-osci_03.bmp
+![](https://raw.githubusercontent.com/generic-electric-unicycle/documentation/master/Generic_EUC-2016.01/generic_EUC-2016.01-osci_02.bmp)
 
-https://raw.githubusercontent.com/generic-electric-unicycle/documentation/master/Generic_EUC-2016.01/generic_EUC-2016.01-osci_04.bmp
+Here we can see that there is a linear transition of the duty-cycle value, when the change on the hall sensor value. This is the first time I see such linear transition on a generic EUC:
 
-https://raw.githubusercontent.com/generic-electric-unicycle/documentation/master/Generic_EUC-2016.01/generic_EUC-2016.01-osci_05.bmp
+![](https://raw.githubusercontent.com/generic-electric-unicycle/documentation/master/Generic_EUC-2016.01/generic_EUC-2016.01-osci_03.bmp)
 
-https://raw.githubusercontent.com/generic-electric-unicycle/documentation/master/Generic_EUC-2016.01/generic_EUC-2016.01-osci_06.bmp
+![](https://raw.githubusercontent.com/generic-electric-unicycle/documentation/master/Generic_EUC-2016.01/generic_EUC-2016.01-osci_04.bmp)
 
-https://raw.githubusercontent.com/generic-electric-unicycle/documentation/master/Generic_EUC-2016.01/generic_EUC-2016.01-osci_07.bmp
+![](https://raw.githubusercontent.com/generic-electric-unicycle/documentation/master/Generic_EUC-2016.01/generic_EUC-2016.01-osci_05.bmp)
 
-https://raw.githubusercontent.com/generic-electric-unicycle/documentation/master/Generic_EUC-2016.01/generic_EUC-2016.01-osci_08.bmp
+![](https://raw.githubusercontent.com/generic-electric-unicycle/documentation/master/Generic_EUC-2016.01/generic_EUC-2016.01-osci_06.bmp)
 
-https://raw.githubusercontent.com/generic-electric-unicycle/documentation/master/Generic_EUC-2016.01/generic_EUC-2016.01-osci_09.bmp
+![](https://raw.githubusercontent.com/generic-electric-unicycle/documentation/master/Generic_EUC-2016.01/generic_EUC-2016.01-osci_07.bmp)
+
+![](https://raw.githubusercontent.com/generic-electric-unicycle/documentation/master/Generic_EUC-2016.01/generic_EUC-2016.01-osci_08.bmp)
+
+![](https://raw.githubusercontent.com/generic-electric-unicycle/documentation/master/Generic_EUC-2016.01/generic_EUC-2016.01-osci_09.bmp)
