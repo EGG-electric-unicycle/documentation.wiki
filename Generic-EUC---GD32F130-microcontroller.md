@@ -32,8 +32,14 @@ Here we can see that there is a linear transition of the duty-cycle value, when 
 
 ![](https://raw.githubusercontent.com/generic-electric-unicycle/documentation/master/Generic_EUC-2016.01/generic_EUC-2016.01-osci_06.bmp)
 
+Here the PWM frequency:
+
 ![](https://raw.githubusercontent.com/generic-electric-unicycle/documentation/master/Generic_EUC-2016.01/generic_EUC-2016.01-osci_07.bmp)
 
-![](https://raw.githubusercontent.com/generic-electric-unicycle/documentation/master/Generic_EUC-2016.01/generic_EUC-2016.01-osci_08.bmp)
+Yellow: motor phase 1 signal. Blue: motor phase 2 signal. Here the motor was stopped:
 
 ![](https://raw.githubusercontent.com/generic-electric-unicycle/documentation/master/Generic_EUC-2016.01/generic_EUC-2016.01-osci_09.bmp)
+
+And here with some rotation:
+
+![](https://raw.githubusercontent.com/generic-electric-unicycle/documentation/master/Generic_EUC-2016.01/generic_EUC-2016.01-osci_08.bmp)
