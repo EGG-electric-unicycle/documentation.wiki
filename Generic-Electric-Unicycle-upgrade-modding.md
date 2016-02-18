@@ -12,5 +12,15 @@ Links to user messages:
 
 **3D printed printed body**
 
-Mystamo user shared on the forum pictures of his 3D printed body for his DIY EUC:
+Mystamo user shared on the forum pictures of his 3D printed body for his 30km/h DIY EUC: [3D Printed 30km/h EUC](http://forum.electricunicycle.org/topic/2810-3d-printed-30kmh-euc/)
+
+![](https://raw.githubusercontent.com/generic-electric-unicycle/documentation/master/3D_print/3D_printed_body-03.jpg)
+
+![](https://raw.githubusercontent.com/generic-electric-unicycle/documentation/master/3D_print/3D_printed_body-05.jpg)
+
+![](https://raw.githubusercontent.com/generic-electric-unicycle/documentation/master/3D_print/3D_printed_body-04.jpg)
+
+![](https://raw.githubusercontent.com/generic-electric-unicycle/documentation/master/3D_print/3D_printed_body-01.jpg)
+
+![](https://raw.githubusercontent.com/generic-electric-unicycle/documentation/master/3D_print/3D_printed_body-02.jpg)
 
