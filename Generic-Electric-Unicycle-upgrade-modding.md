@@ -9,3 +9,8 @@ _Everything about this mod was easier than I thought. The order from alibaba cou
 Links to user messages: 
 * [TG F-5 500W motor upgrade](http://forum.electricunicycle.org/topic/2035-tg-f-5-500w-motor-upgrade/)
 * [Controller replacement 30km/h](http://www.myewheel.org/index.php5/Controller_replacement_30km/h)
+
+**3D printed printed body**
+
+Mystamo user shared on the forum pictures of his 3D printed body for his DIY EUC:
+
