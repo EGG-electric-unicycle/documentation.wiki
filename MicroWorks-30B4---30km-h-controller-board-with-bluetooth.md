@@ -6,7 +6,7 @@ Active component list:
 
 1x ASM1117 3.3v Linear Voltage regulator for 3.3v on Invensense 6050 and STM32
 
-2x ACS7121 Hall Current Sensor on 2 separate Phases - To measure phase current
+2x ACS712ELCTR-05B-T (+-5 amps max)  ma Hall Current Sensor on 2 separate Phases - To measure phase current
 
 3x IR2184s Gate Driver for Half Bridge. Built in fixed Deadband 1 for each N-Fet Pair
 
