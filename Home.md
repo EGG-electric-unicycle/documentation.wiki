@@ -2,9 +2,10 @@ Welcome to the **Generic Electric Unicycle** project!
 
 With this project we plan to make an **OpenSource firmware** for the cheap [Generic Electric Unicycles](Generic Electric Unicycles) (Generic EUC).
 
-Links:
+Pages:
 * [Technical documentation about Generic EUC](Generic-Electric-Unicycles)
 * [Documentation about upgrades/mods to the Generic EUC](Generic-Electric-Unicycle-upgrade-modding)
+* [Wheelemetrics: OpenSource Custom Gotway/King Song app - maybe customized in future to support this OpenSource firmware](https://github.com/esaj/Wheelemetrics)
 * [Forum message for development discussion](http://forum.electricunicycle.org/topic/1109-firmware/)
 * [Github with the firmware, documentation and others sources](https://github.com/generic-electric-unicycle)
 * [List of suggestions, issues for the firmware](https://github.com/generic-electric-unicycle/firmware/issues)
