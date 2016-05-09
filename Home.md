@@ -1,6 +1,6 @@
-Welcome to the **Generic Electric Unicycle** project!
+Welcome to the **EGG firmware - the 1st OpenSource firmware for Electric Unicycle** project!
 
-With this project we plan to make an **OpenSource firmware** for the cheap [Generic Electric Unicycles](Generic Electric Unicycles) (Generic EUC).
+With this project we plan to make an **OpenSource firmware** for the [Generic Electric Unicycles](Generic Electric Unicycles) (Generic EUC).
 
 Pages:
 * [Technical documentation about Generic EUC](Generic-Electric-Unicycles)
