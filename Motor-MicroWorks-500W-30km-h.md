@@ -6,7 +6,7 @@ The generic EUC motor have 48 coils and 44 magnets. It also have 3 hall sensors.
 
 When this motor is controlled with the MicroWorks 30B4 controller board, each hall sensor signal have a period of 2.8ms. Since for each 1 rotation per second equals to 4.032km/h (1.12 * 60 * 60) and hall sensor signal is 22.72ms, at the max speed with all sensor signal of 2.8ms, the velocity is 8.11 times more (22.72/2.8) and so is 32.7km/h.
 
-# Pictures of a generic EUC motor
+# Pictures of the motor MicroWorks 500W 30km/h
 
 ![](https://github.com/generic-electric-unicycle/documentation/raw/master/motors/motor_MicroWorks_500W_30kmh/motor_MicroWorks_500W_30kmh-open.jpg)
 
