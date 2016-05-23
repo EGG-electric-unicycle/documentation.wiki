@@ -1,4 +1,7 @@
-EGG shell is an OpenSource design for a shell for electric unicycles.
+**EGG Electric Unicycle** is a DIY and OpenSource design that is easy to customize for your specific needs:
+* Do you want to use a powerful motor that also runs faster like 30km/h?
+* Do you want to use more batteries to extend the range of your EUC?
+* Do you want to add more lights to improve your EUC visibility at the night and being safer?
 
 # Version 1.0
 Sources for the 3D files including the 3D printable files (STL) are available here: https://github.com/EGG-electric-unicycle/shell/tree/release/v1.0
