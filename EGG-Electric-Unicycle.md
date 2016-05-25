@@ -13,4 +13,4 @@ This shell were design and built on May 2016. The motor is the MicroWorks 500W 3
 To build the shell you will need:
 * 10mm tread rods with 4 washers and 4 nuts : 4 pieces of 135mm lenght each (can be found at cheap on local hardware stores)
 * 6 metal hose clamps (can be found at cheap on local hardware stores)
-* 3D printed parts that you can download here: https://github.com/EGG-electric-unicycle/shell/tree/release/v1.0 - there files were printed on a RepRap type of Prusa I3 3D printer
+* 3D printed parts - this files were printed on a RepRap type of Prusa I3 3D printer
