@@ -4,8 +4,8 @@
 * Do you want to use more batteries to extend the range of your EUC?
 * Do you want to add more lights to improve your EUC visibility and be safer?
 
-# Version 1.0
-Sources for the 3D files including the 3D printable files (STL) are available here: https://github.com/EGG-electric-unicycle/shell/tree/release/v1.0
+# Version 1.1
+Sources for the 3D files including the 3D printable files (STL) are available here: https://github.com/EGG-electric-unicycle/shell/tree/release/v1.1
 
 This shell were design and built on May 2016. The motor is the MicroWorks 500W 30km/h 14" wheel, the board is the MicroWorks 30B4 and the battery is a generic electric unicycle pack of 60V. The mechanical parts like the pedals, pedals arms, nuts and bolts, tire and inner tube were all of them bought from MicroWorks. 
 
