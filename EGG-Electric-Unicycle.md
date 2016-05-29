@@ -4,6 +4,8 @@
 * Do you want to use more batteries to extend the range of your EUC?
 * Do you want to add more lights to improve your EUC visibility and be safer?
 
+Read more on forum message: http://forum.electricunicycle.org/topic/2906-egg-electric-unicycle%C2%A0diy-and-opensource-design-that-is-easy-to-customize-for-your-specific-needs/
+
 # Version 1.1
 Sources for the 3D files including the 3D printable files (STL) are available here: https://github.com/EGG-electric-unicycle/shell/tree/release/v1.1
 
