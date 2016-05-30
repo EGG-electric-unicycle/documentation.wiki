@@ -1,8 +1,8 @@
 **EGG Electric Unicycle** is a DIY and OpenSource design that is easy to customize for your specific needs:
-* Do you want to use a bigger wheel other than the 14'' wheel?
-* Do you want to use a powerful motor that also runs faster like 30km/h?
-* Do you want to use more batteries to extend the range of your EUC?
-* Do you want to add more lights to improve your EUC visibility and be safer?
+* 14 inches or other bigger wheels like 16 or 18 inches
+* 500W powerful motor that also runs faster like 30km/h
+* One or more batteries packs to extend the range of your EUC
+* Lights to improve your EUC visibility and be safer
 
 Read more on forum message: http://forum.electricunicycle.org/topic/2906-egg-electric-unicycle%C2%A0diy-and-opensource-design-that-is-easy-to-customize-for-your-specific-needs/
 
