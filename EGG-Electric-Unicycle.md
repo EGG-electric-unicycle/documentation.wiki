@@ -1,10 +1,20 @@
 **EGG Electric Unicycle** is a DIY and OpenSource design that is easy to customize for your specific needs:
-* 14 inches or other bigger wheels like 16 or 18 inches
-* 500W powerful motor that also runs faster like 30km/h
+* 14 inches, 500W powerful motor that also runs fast up to 30km/h
 * One or more batteries packs to extend the range of your EUC
 * Lights to improve your EUC visibility and be safer
 
 Read more on forum message: http://forum.electricunicycle.org/topic/2906-egg-electric-unicycle%C2%A0diy-and-opensource-design-that-is-easy-to-customize-for-your-specific-needs/
+
+Some pictures and video:
+[![IMAGE ALT TEXT](http://img.youtube.com/vi/B_poys60z6c/0.jpg)](https://www.youtube.com/watch?v=B_poys60z6c)
+
+![](http://forum.electricunicycle.org/uploads/monthly_2016_05/574b6a93c2aa5_2016-05-2917.45.39.thumb.jpg.48ffdf84d021969aa74d0f78bdae7164.jpg)
+
+![](http://forum.electricunicycle.org/uploads/monthly_2016_05/20160529_160951-1024x1820.thumb.jpg.13d0092553a2d4d6a9a63da54f639ee9.jpg)
+
+![](http://forum.electricunicycle.org/uploads/monthly_2016_05/20160529_150455-1024x576.thumb.jpg.0ef0d41f08eb9e1e9935d4b19d39b7f3.jpg)
+
+![](http://forum.electricunicycle.org/uploads/monthly_2016_05/20160529_153757-1024x1820.thumb.jpg.289b7f0fece5fbcc4c6ff5966b516622.jpg)
 
 # Version 1.1
 Sources for the 3D files including the 3D printable files (STL) are available here: https://github.com/EGG-electric-unicycle/shell/tree/release/v1.1
