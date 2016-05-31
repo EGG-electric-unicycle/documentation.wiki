@@ -1,7 +1,18 @@
-**EGG Electric Unicycle** is a DIY and OpenSource design that is easy to customize for your specific needs:
-* 14 inches, 500W powerful motor that also runs fast up to 30km/h
-* One or more batteries packs to extend the range of your EUC
-* Lights to improve your EUC visibility and be safer
+**EGG Electric Unicycle** is a DIY and OpenSource design that can be customized for specific needs (more batteries, powerful motor, lights, etc). Main characteristics of current version:
+* Max velocity of 30km/h on the 500W motor, 14 inches wheel
+* 2 battery packs making a total of 264W (range of 20kms on flat roads with a rider of 100kgs)
+* Bluetooth for configuration and reading in real time the speed, etc
+
+# Philosophy
+An Electric Unicycle (EUC) is a small and simple device. It's composed on mainly 3 parts: motor/wheel; electronic board and battery - all the parts can be bought online and it's easy to assembly. The plastic shell can have a custom design and be 3D printed at home or at  local 3D printing shop.
+
+Building our own Electric Unicycle have many advantages:
+* Customize for your specific needs: more battery packs for more range; more powerful motor for more speed; etc
+* Being able to fix it if something broke with time, like exchanging and old battery for a new one
+* Save on price: you can build an high range EUC for the price of a lower range
+* Customize the colors   
+
+#How to build EGG Electric Unicycle
 
 Read more on forum message: http://forum.electricunicycle.org/topic/2906-egg-electric-unicycle%C2%A0diy-and-opensource-design-that-is-easy-to-customize-for-your-specific-needs/
 
