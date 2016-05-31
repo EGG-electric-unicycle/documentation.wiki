@@ -1,6 +1,7 @@
 **EGG Electric Unicycle** is a DIY and OpenSource design that can be customized for specific needs (more batteries, powerful motor, lights, etc). Main characteristics of current version:
-* Max velocity of 30km/h on the 500W motor, 14 inches wheel
+* Max velocity of 30km/h
 * 2 battery packs making a total of 264W (range of 20kms on flat roads with a rider of 100kgs)
+* 500W motor, 14 inches wheel
 * Bluetooth for configuration and reading in real time the speed, etc
 
 # Philosophy
