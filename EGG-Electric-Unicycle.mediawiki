@@ -1,3 +1,5 @@
+
+
 '''EGG Electric Unicycle''' is a DIY and OpenSource design that can be customized for specific needs (more batteries, powerful motor, lights, etc). Main characteristics of current version:
 * Max velocity of 30km/h
 * 2 battery packs making a total of 264W (range of 20kms on flat roads with a rider of 100kgs)
@@ -39,3 +41,12 @@ To build the shell you will need:
 * 10mm tread rods with 4 washers and 4 nuts : 4 pieces of 135mm lenght each (can be found at cheap on local hardware stores)
 * 6 metal hose clamps (can be found at cheap on local hardware stores)
 * 3D printed parts - this files were printed on a RepRap type of Prusa I3 3D printer
+
+
+{| 
+| Component || Units || Price Unit ($) || Notes
+|- 
+| MicroWorks motor 14'' 500W 30km/h || 1 || 69 ||
+|- 
+| Controller board 30B4 30km/w with bluetooth || 1 || 55 ||
+|}
