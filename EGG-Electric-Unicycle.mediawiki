@@ -44,7 +44,7 @@ To build the shell you will need:
 
 
 {| 
-| Component || Units || Price Unit ($) || Notes
+| '''Component''' || '''Units''' || '''Price Unit ($)''' || '''Notes'''
 |- 
 | MicroWorks motor 14'' 500W 30km/h || 1 || 69 ||
 |- 
