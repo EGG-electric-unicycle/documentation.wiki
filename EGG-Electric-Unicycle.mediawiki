@@ -44,9 +44,17 @@ To build the shell you will need:
 
 
 {| 
-| '''Component''' || '''Units''' || '''Price Unit ($)''' || '''Notes'''
+| '''Component''' || '''Units''' || '''Price Unit ($)''' || '''Link''' || '''Notes'''
 |- 
-| MicroWorks motor 14'' 500W 30km/h || 1 || 69 ||
+| MicroWorks motor 14 inches 500W 30km/h || 1 || 69 || https://wholesaler.alibaba.com/product-detail/High-speed-500w-brushless-motor-self_60457898943.html ||
 |- 
-| Controller board 30B4 30km/w with bluetooth || 1 || 55 ||
+| Controller board 30B4 30km/w with bluetooth || 1 || 55 || https://wholesaler.alibaba.com/product-detail/controller-for-electric-unicycle-with-bluetooth_60244443124.html ||
+|- 
+| Pack of pedals, pedals arms, bolts and nuts || 1 || 25 ||  || There is no link to buy, ask MicroWorks and they will prepare to you.
+|- 
+| Pack of hall cable, connecting wire and power switch || 1 || 12.5 || https://wholesaler.alibaba.com/product-detail/factory-price-Self-balancing-unicycle-accessories_60429756487.html || 
+|- 
+| Inner tube 14 inches || 1 || 6 || https://wholesaler.alibaba.com/product-detail/2015-Wholesale-price-inner-tube-for_60234679006.html || 
+|- 
+| Tire 14 inches || 1 || 11 || https://wholesaler.alibaba.com/product-detail/14-inch-rubber-tire-for-single_60247961610.html || 
 |}
