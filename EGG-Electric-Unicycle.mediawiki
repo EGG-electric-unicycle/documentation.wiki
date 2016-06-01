@@ -57,4 +57,6 @@ To build the shell you will need:
 | Inner tube 14 inches || 1 || 6 || https://wholesaler.alibaba.com/product-detail/2015-Wholesale-price-inner-tube-for_60234679006.html || 
 |- 
 | Tire 14 inches || 1 || 11 || https://wholesaler.alibaba.com/product-detail/14-inch-rubber-tire-for-single_60247961610.html || 
+|- 
+| TOTAL || 178.5 ||  ||  || 
 |}
