@@ -25,11 +25,6 @@ The shell were designed using [http://www.freecadweb.org/ FreeCAD] software that
 After sourcing the parts (see the next part list) you will also need some basic tools like a measuring tape, screwdriver,  metal hacksaw, etc.
 
 == Part list ==
-To build the shell you will need:
-* 8mm threaded shafts and 4 nuts: 4 pieces of 240mm length each (can be found at cheap on local hardware stores)
-* 4 metal hose clamps (can be found at cheap on local hardware stores)
-* [https://github.com/EGG-electric-unicycle/shell/tree/release/v4.1 3D printed parts] - this files were printed on a RepRap type of Prusa I3 3D printer
-
 {| 
 | '''Component''' || '''Units''' || '''Price Unit ($)''' || '''Link''' || '''Notes'''
 |- 
@@ -49,6 +44,16 @@ To build the shell you will need:
 |- 
 | EUC 60V charger || 1 || 11 || http://wholesaler.alibaba.com/product-detail/Adapter-charger-for-unicycle-electric-electric_60239021919.html || 
 |- 
-| TOTAL ||  || 337.5 ||  || 
+| 8mm threaded shafts and 4 nuts || 1 || ~3 || can be found at cheap on local hardware stores || 
+|- 
+| 4 metal hose clamps || 1 || ~4 || can be found at cheap on local hardware stores || 
+|- 
+| 3D printed parts || 1 || ~20 || this files were printed on a RepRap type of Prusa I3 3D printer and use about 0.8kg || 
+|- 
+| TOTAL || $364.5 || - || - || 
 |}
+
+To build the shell you will need:
+
+* [https://github.com/EGG-electric-unicycle/shell/tree/release/v4.1 3D printed parts] - this files were printed on a RepRap type of Prusa I3 3D printer
 
