@@ -48,7 +48,7 @@ After sourcing the parts (see the next part list) you will also need some basic 
 |- 
 | 4 metal hose clamps || 1 || ~4 || can be found at cheap on local hardware stores || 
 |- 
-| 3D printed parts || 1 || ~20 || this files were printed on a RepRap type of Prusa I3 3D printer and use about 0.8kg || 
+| 3D printed parts || 1 || ~20 || the parts can be 3D printed at home or at a local hackerspace or 3D printing shop || this files were printed on a RepRap type of Prusa I3 3D printer and the total usage were about 0.8kg 
 |- 
 | TOTAL || $364.5 || - || - || 
 |}
