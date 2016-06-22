@@ -34,7 +34,7 @@ After sourcing the parts (see the next part list) you will also need some basic 
 |- 
 | Battery Pack 16S 132Wh lithium || 2 || 69 || http://wholesaler.alibaba.com/product-detail/16-pieces-132-wh-3-7_60238936177.html ||
 |- 
-| Pack of pedals, pedals arms, bolts and nuts || 1 || 35 ||  || http://wholesaler.alibaba.com/product-detail/universal-electric-unicycle-pedals-mounters-accessories_60505919225.html
+| Pack of pedals, pedals arms, bolts and nuts || 1 || 35 || http://wholesaler.alibaba.com/product-detail/universal-electric-unicycle-pedals-mounters-accessories_60505919225.html || 
 |- 
 | Pack of hall cable, connecting wire and power switch || 1 || 12.5 || https://wholesaler.alibaba.com/product-detail/factory-price-Self-balancing-unicycle-accessories_60429756487.html || 
 |- 
