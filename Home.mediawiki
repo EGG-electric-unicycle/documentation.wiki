@@ -4,8 +4,11 @@
 * 500W motor, 14 inches wheel
 * Bluetooth for configuration and reading in real time the speed, current, board temperature, etc
 
-See the video here: https://www.youtube.com/watch?v=2dLySbCUke8<br/>
+Video promotional: https://www.youtube.com/watch?v=2dLySbCUke8<br/>
 [[http://img.youtube.com/vi/2dLySbCUke8/0.jpg]]
+
+Video "EGG Electric Unicycle - promotion at Makerfaire Lisbon": https://youtu.be/KW8zMBRCQFs<br/>
+[[http://img.youtube.com/vi/KW8zMBRCQFs/0.jpg]]
 
 = Philosophy =
 An Electric Unicycle (EUC) is a small and simple device. It's composed on mainly 3 parts: motor/wheel; electronic board and battery - all the parts can be bought online and it's easy to assembly. The plastic shell can have a custom design and be 3D printed at home or at  local 3D printing shop.
@@ -23,6 +26,8 @@ The motor used is the [http://microworks.en.alibaba.com/ MicroWorks] 500W 30km/h
 The shell were designed using [http://www.freecadweb.org/ FreeCAD] software that is free and OpenSource. The shell were designed to be 3D printed (if you don't have a 3D printer, you can search on your town for an hacker space or such that may provide 3D printing services) and the sources files including the 3D printable files (STL) are available [https://github.com/EGG-electric-unicycle/shell/tree/release/v4.1 here on github].
 
 After sourcing the parts (see the next part list) you will also need some basic tools like a measuring tape, screwdriver,  metal hacksaw, etc.
+
+If you have questions, please [http://forum.electricunicycle.org/topic/2906-egg-electric-unicycle%C2%A0diy-and-opensource-design-that-is-easy-to-customize-for-your-specific-needs/ post on the forum]. 
 
 == Part list ==
 {| 
