@@ -16,6 +16,8 @@ MOD to add RGB LED strip to EGG EUC - read more here: [[MicroWorks-30B4-controll
 Video showing the EGG EUC with the RGB LED strip: https://youtu.be/OFdzoj7q6qY<br/>
 [[http://img.youtube.com/vi/OFdzoj7q6qY/0.jpg]]
 
+NOTE: if you prefer to buy a ready EUC, you can buy from MicroWorks a model that (may) have the same motor, control board and battery packs: https://wholesaler.alibaba.com/product-detail/Promotional-340-680wh-battery-GEEKWHEEL-DIY_60490047653.html
+
 = Philosophy =
 An Electric Unicycle (EUC) is a small and simple device. It's composed on mainly 3 parts: motor/wheel; electronic board and battery - all the parts can be bought online and it's easy to assembly. The plastic shell can have a custom design and be 3D printed at home or at  local 3D printing shop.
 
