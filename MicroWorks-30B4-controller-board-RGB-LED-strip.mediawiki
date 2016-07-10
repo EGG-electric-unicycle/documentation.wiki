@@ -1,0 +1,15 @@
+With this MOD, an EUC using MicroWorks 30B4 controller board will have a RGB LED strip that will turn red when the rides brakes (STOP light) and will make an animation with color that increases in speed when the EUC speed increases - please see the video:
+
+Video "EGG Electric Unicycle - promotion at Makerfaire Lisbon 2016": https://youtu.be/OFdzoj7q6qY<br/>
+[[http://img.youtube.com/vi/OFdzoj7q6qY/0.jpg]]
+<br/>
+
+https://github.com/EGG-electric-unicycle/RGB_LED_bar/blob/master/RGB_led_bar/RGB_led_bar.ino
+
+= Philosophy =
+Riding an EUC during the night is much more cool if it has lights (important for safety reasons!) but is is even more cool if the lights have color and they can work as a brake STOP light, increase the animation speed with the EUC speed, etc.
+
+= How to build =
+The MicroWorks 30B4 board have a Bluetooth module and the EUC information like speed, battery voltage e motor current is always sent out every 2ms, to the module, by UART. We can read the information at the TX pin of UART and use it for our needs.<br/>
+On this MOD I used an cheap Arduino Pro Mini to read and process the data from TX pin of UART. Then I controlled a cheap RGB LED strip model WS2812b with 15 RGB LEDs.<br/>
+For the power supply, I used the [https://github.com/EGG-electric-unicycle/documentation/wiki/How-to-MOD-MicroWorks-60V-to-12V-stepdown-converter MicroWorks 60V to 12V stepdown converter (modded to output 5V)]. As the WS2812b and Arduino need 5V, I used the step down converter with 5V output. The max current the WS2812b with the 15 LEDs and the Arduino sink should be under 1A and so is ok for stepdown converter that can handle max of 2A.
