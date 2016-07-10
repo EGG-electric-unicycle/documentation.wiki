@@ -4,8 +4,6 @@ Video "EGG Electric Unicycle - promotion at Makerfaire Lisbon 2016": https://you
 [[http://img.youtube.com/vi/OFdzoj7q6qY/0.jpg]]
 <br/>
 
-https://github.com/EGG-electric-unicycle/RGB_LED_bar/blob/master/RGB_led_bar/RGB_led_bar.ino
-
 = Philosophy =
 Riding an EUC during the night is much more cool if it has lights (important for safety reasons!) but is is even more cool if the lights have color and they can work as a brake STOP light, increase the animation speed with the EUC speed, etc.
 
@@ -23,3 +21,4 @@ As showing on the following picture, I used a small board to fix the original Bl
 The following picture shows the final assembly on the EGG EUC, including the WS2812b RGB LED strip that were glued with hotmelt glue to the plastic shell:<br/>
 [[https://github.com/EGG-electric-unicycle/documentation/raw/master/EGG_EUC-RGB_LED_strip-01-800x.jpg]]
 
+https://github.com/EGG-electric-unicycle/RGB_LED_bar/blob/master/RGB_led_bar/RGB_led_bar.ino
