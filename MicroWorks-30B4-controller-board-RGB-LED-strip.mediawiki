@@ -1,7 +1,7 @@
 With this MOD, an EUC using MicroWorks 30B4 controller board will have a RGB LED strip that will turn red when the rides brakes (STOP light) and will make an animation with color that increases in speed when the EUC speed increases - please see the video:
 
-Video "EGG Electric Unicycle - promotion at Makerfaire Lisbon 2016": https://youtu.be/OFdzoj7q6qY<br/>
-[[http://img.youtube.com/vi/OFdzoj7q6qY/0.jpg]]
+Video "EGG Electric Unicycle - promotion at Makerfaire Lisbon 2016": https://youtu.be/GVwIKUGX1u8<br/>
+[[http://img.youtube.com/vi/GVwIKUGX1u8/0.jpg]]
 <br/>
 
 = Philosophy =
