@@ -11,5 +11,14 @@ Riding an EUC during the night is much more cool if it has lights (important for
 
 = How to build =
 The MicroWorks 30B4 board have a Bluetooth module and the EUC information like speed, battery voltage e motor current is always sent out every 2ms, to the module, by UART. We can read the information at the TX pin of UART and use it for our needs.<br/>
+
 On this MOD I used an cheap Arduino Pro Mini to read and process the data from TX pin of UART. Then I controlled a cheap RGB LED strip model WS2812b with 15 RGB LEDs.<br/>
-For the power supply, I used the [https://github.com/EGG-electric-unicycle/documentation/wiki/How-to-MOD-MicroWorks-60V-to-12V-stepdown-converter MicroWorks 60V to 12V stepdown converter (modded to output 5V)]. As the WS2812b and Arduino need 5V, I used the step down converter with 5V output. The max current the WS2812b with the 15 LEDs and the Arduino sink should be under 1A and so is ok for stepdown converter that can handle max of 2A.
+
+For the power supply, I used the [https://github.com/EGG-electric-unicycle/documentation/wiki/How-to-MOD-MicroWorks-60V-to-12V-stepdown-converter MicroWorks 60V to 12V stepdown converter (modded to output 5V)]. As the WS2812b and Arduino need 5V, I used the step down converter with 5V output. The max current the WS2812b with the 15 LEDs and the Arduino sink should be under 1A and so is ok for stepdown converter that can handle max of 2A.<br/>
+I used a switch to turn on/off the power supply (at the input of the stepdown converter).
+
+Pictures showing 
+[[https://github.com/EGG-electric-unicycle/documentation/raw/master/EGG_EUC-RGB_LED_strip-02-800x.jpg]]
+
+[[https://github.com/EGG-electric-unicycle/documentation/raw/master/EGG_EUC-RGB_LED_strip-01-800x.jpg]]
+
