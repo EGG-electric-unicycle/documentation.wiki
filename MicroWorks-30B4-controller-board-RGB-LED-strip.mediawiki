@@ -14,11 +14,12 @@ The MicroWorks 30B4 board have a Bluetooth module and the EUC information like s
 
 On this MOD I used an cheap Arduino Pro Mini to read and process the data from TX pin of UART. Then I controlled a cheap RGB LED strip model WS2812b with 15 RGB LEDs.<br/>
 
-For the power supply, I used the [https://github.com/EGG-electric-unicycle/documentation/wiki/How-to-MOD-MicroWorks-60V-to-12V-stepdown-converter MicroWorks 60V to 12V stepdown converter (modded to output 5V)]. As the WS2812b and Arduino need 5V, I used the step down converter with 5V output. The max current the WS2812b with the 15 LEDs and the Arduino sink should be under 1A and so is ok for stepdown converter that can handle max of 2A.<br/>
-I used a switch to turn on/off the power supply (at the input of the stepdown converter).
+For the power supply, I used the [https://github.com/EGG-electric-unicycle/documentation/wiki/How-to-MOD-MicroWorks-60V-to-12V-stepdown-converter MicroWorks 60V to 12V step down converter (modded to output 5V)]. As the WS2812b and Arduino need 5V, I used the step down converter with 5V output. The max current the WS2812b with the 15 LEDs and the Arduino sink should be under 1A and so is ok for step down converter that can handle max of 2A.<br/>
+I used a switch to turn on/off the power supply (at the input of the ste pdown converter).
 
-Pictures showing 
+As showing on the following picture, I used a small board to fix the original Bluetooth module (from the 30B4 controller board) together with the Arduino and the step down converter. I also added 3 connectors: 1 for the 60V power supply coming from the main board; 1 for the on/off switch and the last one for the WS2812b RGB LED strip:<br/>
 [[https://github.com/EGG-electric-unicycle/documentation/raw/master/EGG_EUC-RGB_LED_strip-02-800x.jpg]]
 
+The following picture shows the final assembly on the EGG EUC, including the WS2812b RGB LED strip that were glued with hotmelt glue to the plastic shell:<br/>
 [[https://github.com/EGG-electric-unicycle/documentation/raw/master/EGG_EUC-RGB_LED_strip-01-800x.jpg]]
 
