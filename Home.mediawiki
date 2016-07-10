@@ -13,8 +13,8 @@ Video "EGG Electric Unicycle - promotion at Makerfaire Lisbon 2016": https://you
 We won a prize with EGG EUC for "One of the best Maker projects of Makerfaire Lisbon 2016".
 
 MOD to add RGB LED strip to EGG EUC - read more here: [[MicroWorks-30B4-controller-board-RGB-LED-strip]]<br/>
-Video showing the EGG EUC with the RGB LED strip: https://youtu.be/OFdzoj7q6qY<br/>
-[[http://img.youtube.com/vi/OFdzoj7q6qY/0.jpg]]
+Video showing the EGG EUC with the RGB LED strip: https://youtu.be/GVwIKUGX1u8<br/>
+[[http://img.youtube.com/vi/GVwIKUGX1u8/0.jpg]]
 
 NOTE: if you prefer to buy a ready EUC, you can buy from MicroWorks a model that (may) have the same motor, control board and battery packs: https://wholesaler.alibaba.com/product-detail/Promotional-340-680wh-battery-GEEKWHEEL-DIY_60490047653.html
 
