@@ -31,10 +31,14 @@ Building our own Electric Unicycle have many advantages:
 
 You can download the Android app here: [https://github.com/EGG-electric-unicycle/documentation/blob/master/apps/GotWay3.4.51-English_edition.apk?raw=true GotWay3.4.51-English_edition.apk]
 
-Main features of the app:
+Main features of the app:<br>
 * Horizontal calibration of the wheel
-* Real time speed, 
+* 3 riding modes: Madden, Comfort and Soft
+* Real time battery state, speed, trip distance, battery voltage, motor current and control board temperature
+* Android phone vibration after a specific limit speed (very useful!)
+* Beep the EUC buzzer
 
+Screenshots:<br>
 [[https://github.com/EGG-electric-unicycle/documentation/blob/master/apps/GotWay3.4.51-English_edition-1.png]]
 
 [[https://github.com/EGG-electric-unicycle/documentation/blob/master/apps/GotWay3.4.51-English_edition-2.png]]
@@ -42,8 +46,6 @@ Main features of the app:
 [[https://github.com/EGG-electric-unicycle/documentation/blob/master/apps/GotWay3.4.51-English_edition-3.png]]
 
 [[https://github.com/EGG-electric-unicycle/documentation/blob/master/apps/GotWay3.4.51-English_edition-4.png]]
-
-
 
 = How to build the EGG electric unicycle =
 
