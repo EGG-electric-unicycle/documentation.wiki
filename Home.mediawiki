@@ -37,11 +37,11 @@ Main features of the app:
 
 [[https://github.com/EGG-electric-unicycle/documentation/blob/master/apps/GotWay3.4.51-English_edition-1.png]]
 
-[[https://github.com/EGG-electric-unicycle/documentation/blob/master/apps/GotWay3.4.51-English_edition-2.png?raw=true]]
+[[https://github.com/EGG-electric-unicycle/documentation/blob/master/apps/GotWay3.4.51-English_edition-2.png]]
 
-[[https://github.com/EGG-electric-unicycle/documentation/blob/master/apps/GotWay3.4.51-English_edition-3.png?raw=true]]
+[[https://github.com/EGG-electric-unicycle/documentation/blob/master/apps/GotWay3.4.51-English_edition-3.png]]
 
-[[https://github.com/EGG-electric-unicycle/documentation/blob/master/apps/GotWay3.4.51-English_edition-4.png?raw=true]]
+[[https://github.com/EGG-electric-unicycle/documentation/blob/master/apps/GotWay3.4.51-English_edition-4.png]]
 
 
 
