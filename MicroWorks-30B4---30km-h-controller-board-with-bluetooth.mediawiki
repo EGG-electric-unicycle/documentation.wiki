@@ -48,3 +48,15 @@ Current = signed 16 bit in, real value = value / 100.0  (A)<br>
 Temperature = signed 16bit int, real value = value  / 340.0 + 36.53  (Celsius)<br>
 END sequence: 0x0 0x0 0xff 0xfe 0x0<br><br>
 Thanks to esaj for documenting the protocol: http://forum.electricunicycle.org/topic/870-gotwaykingsong-protocol-reverse-engineering/#comment-9039
+
+= Battery voltage and power =
+When the power available is 20%, the board will beep (even when the motor is stopped).
+
+53.1 0%
+53.2 10%
+54.2 20%
+56.4 30% 
+57.9 40% 
+59.3 50% 
+60.7 60% 
+61.9 70%
