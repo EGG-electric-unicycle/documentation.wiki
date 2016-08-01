@@ -36,3 +36,16 @@ When the temperature achieve 65ºC, the EUC will make 2 quick beeps and tilt bac
 [[https://github.com/EGG-electric-unicycle/documentation/blob/master/30B4-max_temperature_alert.png]]
 
 There is no temperature sensor on the board. I believe the system uses the STM32F103 internal temperature sensor.
+
+= UART Bluetooth protocol information =
+
+START sequence: 0x18 0x5A 0x5A 0x5A 0x5A 0x55 0xAA<br>
+The next following 12 bytes will contain the following data, and calculate the real value:<br>
+Voltage = signed 16bit int, real value = value / 100.0   (ie 188C = 6284  / 100 = 62.84V)<br>
+Speed =  signed 16 bit int, real value = value / 100.0 * 3.6<br>
+Trip = signed/unsigned 32 bit int, real value = value / 1000.0  (kilometers)<br>
+Current = signed 16 bit in, real value = value / 100.0  (A)<br>
+Temperature = signed 16bit int, real value = value  / 340.0 + 36.53  (Celsius)<br>
+END sequence: 0x0 0x0 0xff 0xfe 0x0<br><br>
+
+Thanks to esaj for documenting the protocol: http://forum.electricunicycle.org/topic/870-gotwaykingsong-protocol-reverse-engineering/#comment-9039
