@@ -47,5 +47,4 @@ Trip = signed/unsigned 32 bit int, real value = value / 1000.0  (kilometers)<br>
 Current = signed 16 bit in, real value = value / 100.0  (A)<br>
 Temperature = signed 16bit int, real value = value  / 340.0 + 36.53  (Celsius)<br>
 END sequence: 0x0 0x0 0xff 0xfe 0x0<br><br>
-
 Thanks to esaj for documenting the protocol: http://forum.electricunicycle.org/topic/870-gotwaykingsong-protocol-reverse-engineering/#comment-9039
