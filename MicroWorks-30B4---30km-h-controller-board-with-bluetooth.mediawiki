@@ -52,11 +52,30 @@ Thanks to esaj for documenting the protocol: http://forum.electricunicycle.org/t
 = Battery voltage and power =
 When the power available is 20%, the board will beep (even when the motor is stopped).
 
-53.1 0%
-53.2 10%
-54.2 20%
-56.4 30% 
-57.9 40% 
-59.3 50% 
-60.7 60% 
-61.9 70%
+Some of the following values were measured and others were extrapolated.
+{| 
+| '''Voltage (v)''' || '''Battery state of charge (%)'''
+|- 
+| 52.1 || 0
+|- 
+| 53.1 || 10
+|- 
+| 54.2 || 20
+|- 
+| 56.4 || 30
+|- 
+| 57.9 || 40
+|- 
+| 59.3 || 50
+|- 
+| 60.7 || 60
+|- 
+| 61.9 || 70
+|- 
+| 63.6 || 80
+|- 
+| 65.0 || 90
+|- 
+| 66.5 || 100
+|}
+
