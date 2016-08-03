@@ -50,7 +50,7 @@ END sequence: 0x0 0x0 0xff 0xfe 0x0<br><br>
 Thanks to esaj for documenting the protocol: http://forum.electricunicycle.org/topic/870-gotwaykingsong-protocol-reverse-engineering/#comment-9039
 
 = Battery voltage and power =
-When the power available is 20%, the board will beep (even when the motor is stopped).
+When the power available is 20% or less, the board will beep (even when the motor is stopped).
 
 Some of the following values were measured and others were extrapolated.
 {| 
