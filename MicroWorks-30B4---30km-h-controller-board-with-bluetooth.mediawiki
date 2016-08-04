@@ -1,20 +1,16 @@
-Seller MicroWorks: http://microworks.en.alibaba.com/
-
-Product page: http://wholesaler.alibaba.com/product-detail/2016-balance-scooter-controller-Motherboard-with_60376493987.html
+= Schematic =
+* Seller MicroWorks: http://microworks.en.alibaba.com/
+* Product page: http://wholesaler.alibaba.com/product-detail/2016-balance-scooter-controller-Motherboard-with_60376493987.html
+* Simplified schematic, designed on KiCAD: https://github.com/EGG-electric-unicycle/electronics-gen2_boards/raw/master/MicroWorks_30B4/MicroWorks_30B4.sch.png
+* Sources on github: https://github.com/EGG-electric-unicycle/electronics-gen2_boards 
 
 Active component list:
-
-1x ASM1117 3.3v Linear Voltage regulator for 3.3v on Invensense 6050 and STM32
-
-2x ACS712ELCTR-05B-T (+-5 amps max)  ma Hall Current Sensor on 2 separate Phases - To measure phase current
-
-3x IR2184s Gate Driver for Half Bridge. Built in fixed Deadband 1 for each N-Fet Pair
-
-2x XL7005A SMPS Max 80v input Output can be adjusted 1 is used to produce 15-20v for Gate driver IC's The other most likely produces 5-12v for Current sensors or maybe just the 1117 to produce 3.3v with minimal losses.
-
-1x Invensense 6050 (needs no introduction) 6Axis Accel/Gyro with nifity build in filtering
-
-1x STM32F103C8T6 ARM microcontroller
+* 1x ASM1117 3.3v Linear Voltage regulator for 3.3v on Invensense 6050 and STM32
+* 2x ACS712ELCTR-05B-T (+-5 amps max)  ma Hall Current Sensor on 2 separate Phases - To measure phase current
+* 3x IR2184s Gate Driver for Half Bridge. Built in fixed Deadband 1 for each N-Fet Pair
+* 2x XL7005A SMPS Max 80v input Output can be adjusted 1 is used to produce 15-20v for Gate driver IC's The other most likely produces 5-12v for Current sensors or maybe just the 1117 to produce 3.3v with minimal losses.
+* 1x Invensense 6050 (needs no introduction) 6Axis Accel/Gyro with nifity build in filtering
+* 1x STM32F103C8T6 ARM microcontroller
 
 = Bluetooth / UART signals =
 The board is always sending data about the board voltage, motor speed, motor current, etc. The baud rate is 115200 bits/s.
@@ -48,6 +44,12 @@ Current = signed 16 bit in, real value = value / 100.0  (A)<br>
 Temperature = signed 16bit int, real value = value  / 340.0 + 36.53  (Celsius)<br>
 END sequence: 0x0 0x0 0xff 0xfe 0x0<br><br>
 Thanks to esaj for documenting the protocol: http://forum.electricunicycle.org/topic/870-gotwaykingsong-protocol-reverse-engineering/#comment-9039
+
+= Firmware programming over Bluetooth =
+
+The STM32 boot0 pin is connected to 3.3V with a pullup resistor, this means that the code that boots at reset time is the firmware. The same boot0 pin connected to the the UART Bluetooth module header, with label "BO" and this means that the module can enable the flash programming by connecting this pin to GND. If the firmware have a command to reset the STM32, it will reset to STM32 bootloader and the firmware can be then programmed by bluetooth.
+
+NOTE: Original firmware have Serial Wire Debug (SWD) disabled and so to enable it, just connect the boot0 pin to GND and use SWD to erase the STM and it will then be ready to be flashed and debugged.
 
 = Battery voltage and power =
 When the power available is 20% or less, the board will beep (even when the motor is stopped).
