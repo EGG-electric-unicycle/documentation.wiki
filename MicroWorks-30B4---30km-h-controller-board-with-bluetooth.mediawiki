@@ -54,10 +54,8 @@ Commands:
 * Horizontal alignment: ",cycycy"
 * View current: "m"
 * Check temperature: "n" - looks like it could be continuously send to the wheel at some point, but I haven't figured out the logic which does it at least yet
-* UNTESTED - Turn off level 1 alarm: "ub"
-* UNTESTED - Turn off level 2 alarm: "ib"
-* UNTESTED - Turn on speed alarm: "ob"
 NOTE: all the bytes sent in the commands should have a delay of 500ms between each of them.<br>
+<br>
 Thanks to esaj for documenting the protocol: http://forum.electricunicycle.org/topic/870-gotwaykingsong-protocol-reverse-engineering/#comment-9039<br>
 <br>
 = Firmware programming over Bluetooth =
