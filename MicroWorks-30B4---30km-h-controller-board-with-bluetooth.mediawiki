@@ -31,7 +31,8 @@ The data is sent every 200ms, as shown on next oscilloscope screenshots:
 When the temperature achieve 65ºC, the EUC will make 2 quick beeps and tilt back the pedals. Here is a screenshot showing the app and the temperature on that situation:<br>
 [[https://github.com/EGG-electric-unicycle/documentation/blob/master/30B4-max_temperature_alert.png]]
 
-There is no temperature sensor on the board. I believe the system uses the STM32F103 internal temperature sensor.
+There is no temperature sensor on the board. I believe the system uses the temperature value returned by the MPU6050.<br>
+The STM32F103 also have an internal temperature sensor but seems this sensor would need to be calibrated on production line.
 
 = UART Bluetooth protocol information =
 
