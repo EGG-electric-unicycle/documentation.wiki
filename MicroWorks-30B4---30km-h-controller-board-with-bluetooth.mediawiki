@@ -44,46 +44,17 @@ Current = signed 16 bit in, real value = value / 100.0  (A)<br>
 Temperature = signed 16bit int, real value = value  / 340.0 + 36.53  (Celsius)<br>
 END sequence: 0x0 0x0 0xff 0xfe 0x0<br>
 <br>
-Tapping the loudspeaker icon apparently makes the wheel beep, also there's Ring five seconds under the menu, which sends 'b's to the wheel for 5 seconds:<br>
-b<br>
-<br>
-Madden mode:<br>
-h<br>
-b<br>
-<br>
-Comfort mode:<br>
-f<br>
-b<br>
-<br>
-Soft mode:<br>
-s<br>
-b<br>
-<br>
-View current (I don't know if the wheel needs this, the data captures I've had so far always have contained the current-information):<br>
-m<br>
-<br>
-Turn off level 1 alarm:<br>
-u<br>
-b<br>
-<br>
-Turn off level 2 alarm:
-i<br>
-b<br>
-<br>
-Turn on speed alarm:<br>
-o<br>
-b<br>
-<br>
-Calibrate (the first character's a comma, it might be that only the first c y -pair is needed, or maybe all of them...):<br>
-,<br>
-c<br>
-y<br>
-c<br>
-y<br>
-c<br>
-y<br>
-<br>
-There's still 'n' -command in the code, but I don't know what it does, it looks like it could be continuously send to the wheel at some point, but I haven't figured out the logic which does it at least yet.<br>
+* Beep: Vibrate during five seconds: "b"
+* Vibrate during five seconds: ",bbbbbbbbb"
+* Ride mode - Madden: "hb"
+* Ride mode - Comfort: "fb"
+* Ride mode - Comfort: "sb"
+* Horizontal alignment: ",cycycy"
+* View current: "m"
+* Check temperature: "n" - looks like it could be continuously send to the wheel at some point, but I haven't figured out the logic which does it at least yet
+* UNTESTED - Turn off level 1 alarm: "ub"
+* UNTESTED - Turn off level 2 alarm: "ib"
+* UNTESTED - Turn on speed alarm: "ob"
 <br>
 Thanks to esaj for documenting the protocol: http://forum.electricunicycle.org/topic/870-gotwaykingsong-protocol-reverse-engineering/#comment-9039<br>
 <br>
