@@ -42,7 +42,7 @@ Speed =  signed 16 bit int, real value = value / 100.0 * 3.6<br>
 Trip = signed/unsigned 32 bit int, real value = value / 1000.0  (kilometers)<br>
 Current = signed 16 bit in, real value = value / 100.0  (A)<br>
 Temperature = signed 16bit int, real value = value  / 340.0 + 36.53  (Celsius)<br>
-Unknown: 0x0<br> (this value sometimes is 0, 1 or 2)
+Unknown: 0x0 (this value sometimes is 0, 1 or 2)<br>
 END sequence: 0x0 0xff 0xfe 0x0<br>
 <br>
 Commands:
@@ -57,6 +57,7 @@ Commands:
 * UNTESTED - Turn off level 1 alarm: "ub"
 * UNTESTED - Turn off level 2 alarm: "ib"
 * UNTESTED - Turn on speed alarm: "ob"
+NOTE: all the bytes sent in the commands should have a delay of 500ms between each of them.<br>
 Thanks to esaj for documenting the protocol: http://forum.electricunicycle.org/topic/870-gotwaykingsong-protocol-reverse-engineering/#comment-9039<br>
 <br>
 = Firmware programming over Bluetooth =
