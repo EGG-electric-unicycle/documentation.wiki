@@ -1,0 +1,31 @@
+= EGG Electric Unicycle app =
+
+This app should work with Electric Unicycles that uses the MicroWorks 30B4 controller board. It is OpenSource and the sources are on Github: [https://github.com/EGG-electric-unicycle/egg_app]
+
+EGG Electric Unicycle is a DIY and OpenSource design that can be customized for specific needs (more batteries, powerful motor, lights, etc). Please read the project page here: [https://github.com/EGG-electric-unicycle/documentation/wiki]
+
+You can download the Android app here: [https://github.com/EGG-electric-unicycle/egg_app/releases]
+
+Main features of the app:<br>
+* Real time speed, trip distance and battery state
+* Advanced view with motor current, motor voltage and board temperature
+
+* Horizontal calibration of the wheel
+* 3 riding modes: Madden, Comfort and Soft
+* Real time battery state, speed, trip distance, battery voltage, motor current and control board temperature
+* Android phone vibration after a specific limit speed (very useful!)
+* Beep the EUC buzzer
+
+Motivations:<br>
+There are a few reasons that move us everyday on developing OpenSource technology and knowledge for Electric Unicycles. Our inspiration comes from many successful OpenSource projects like: Wikipedia; Linux; Arduino; RepRap.
+
+We have kids and we want to improve the world for them, the new generations - we really believe in reducing the CO2 emissions for a greener environment.
+
+Acknowledgments:<br>
+* ElectricUnicycle.org community forum: [http://forum.electricunicycle.org/]
+* MicroWorks for selling unitary components for Electric Unicycle and stimulate DIY: [http://microworks.en.alibaba.com/]
+* Wheelemetrics OpenSource app from Esaj: [https://github.com/esaj/Wheelemetrics]
+* Esaj and others that documented the data protocol sent by Bluetooth: [http://forum.electricunicycle.org/topic/870-gotwaykingsong-protocol-reverse-engineering]
+
+License:<br>
+EGG Electric Unicycle app has a GNU GENERAL PUBLIC LICENSE Version 3 because we believe in OpenSource. Please do not use this app and/or code in products that are closed source or are crippled by a patent.
