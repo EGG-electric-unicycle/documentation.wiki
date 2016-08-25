@@ -1,33 +1,27 @@
-= EGG Electric Unicycle app =
+This app should work with Electric Unicycles that uses the MicroWorks 30B4 controller board. It is OpenSource and [https://github.com/EGG-electric-unicycle/egg_app the sources are on Github].
 
-This app should work with Electric Unicycles that uses the MicroWorks 30B4 controller board. It is OpenSource and the sources are on Github: [https://github.com/EGG-electric-unicycle/egg_app]
-
-EGG Electric Unicycle is a DIY and OpenSource design that can be customized for specific needs (more batteries, powerful motor, lights, etc). Please read the project page here: [https://github.com/EGG-electric-unicycle/documentation/wiki]
-
-You can download the Android app here: [https://github.com/EGG-electric-unicycle/egg_app/releases]
+You can download the Android app and see screenshots [https://github.com/EGG-electric-unicycle/egg_app/releases here].
 
 Main features of the app:<br>
-* Real time speed, trip distance and battery state
-* Advanced view with motor current, motor voltage and board temperature
+* Shows real time speed, trip distance and battery state
+* Advanced view shows also motor current, motor voltage and board temperature
 * Beep the EUC buzzer
 * Horizontal calibration of the wheel
 * Calibration of 3 riding modes: Madden, Comfort and Soft
 
+[[https://cloud.githubusercontent.com/assets/147128/17609025/f6f14fc0-6028-11e6-9049-fef94533281d.png]]
 
+[[https://cloud.githubusercontent.com/assets/147128/17790209/6fb1410e-658d-11e6-8de5-fb7f1250b564.png]]
 
-Motivations:<br>
-There are a few reasons that move us everyday on developing OpenSource technology and knowledge for Electric Unicycles. Our inspiration comes from many successful OpenSource projects like: Wikipedia; Linux; Arduino; RepRap.
-
+= Motivations =
+There are a few reasons that move us everyday on developing OpenSource technology and knowledge for Electric Unicycles. Our inspiration comes from many successful OpenSource projects like: Wikipedia; Linux; Arduino; RepRap.<br>
+<br>
 We have kids and we want to improve the world for them, the new generations - we really believe in reducing the CO2 emissions for a greener environment.
-
-
-Acknowledgments:<br>
+= Acknowledgments =
 * ElectricUnicycle.org community forum: [http://forum.electricunicycle.org/]
 * MicroWorks for selling unitary components for Electric Unicycle and stimulate DIY: [http://microworks.en.alibaba.com/]
 * Wheelemetrics OpenSource app from Esaj: [https://github.com/esaj/Wheelemetrics]
 * Esaj and others that documented the data protocol sent by Bluetooth: [http://forum.electricunicycle.org/topic/870-gotwaykingsong-protocol-reverse-engineering]
 
-
-
-License:<br>
+= License =
 EGG Electric Unicycle app has a GNU GENERAL PUBLIC LICENSE Version 3 because we believe in OpenSource. Please do not use this app and/or code in products that are closed source or are crippled by a patent.
