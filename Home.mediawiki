@@ -64,21 +64,21 @@ If you have questions, please [http://forum.electricunicycle.org/topic/2906-egg-
 {| 
 | '''Component''' || '''Units''' || '''Price Unit ($)''' || '''Link''' || '''Notes'''
 |- 
-| MicroWorks motor 14 inches 500W 30km/h || 1 || 69 || https://wholesaler.alibaba.com/product-detail/High-speed-500w-brushless-motor-self_60457898943.html ||
+| MicroWorks motor 14 inches 500W 30km/h || 1 || 69 || [https://wholesaler.alibaba.com/product-detail/High-speed-500w-brushless-motor-self_60457898943.html MicroWorks Alibaba] || Technical information: [[Motor MicroWorks 500W 30km h]]
 |- 
-| Controller board 30B4 30km/w with bluetooth || 1 || 55 || https://wholesaler.alibaba.com/product-detail/controller-for-electric-unicycle-with-bluetooth_60244443124.html ||
+| Controller board 30B4 30km/w with bluetooth || 1 || 55 || [https://wholesaler.alibaba.com/product-detail/controller-for-electric-unicycle-with-bluetooth_60244443124.html MicroWorks Alibaba] || Technical information: [[MicroWorks 30B4 30kmh controller board with bluetooth]]
 |- 
-| Battery Pack 16S 132Wh lithium || 2 || 69 || http://wholesaler.alibaba.com/product-detail/16-pieces-132-wh-3-7_60238936177.html ||
+| Battery Pack 16S 132Wh lithium || 2 || 69 || [http://wholesaler.alibaba.com/product-detail/16-pieces-132-wh-3-7_60238936177.html MicroWorks Alibaba] || Technical information: [[Battery]]
 |- 
-| Pack of pedals, pedals arms, bolts and nuts || 1 || 35 || http://wholesaler.alibaba.com/product-detail/universal-electric-unicycle-pedals-mounters-accessories_60505919225.html || 
+| Pack of pedals, pedals arms, bolts and nuts || 1 || 35 || [http://wholesaler.alibaba.com/product-detail/universal-electric-unicycle-pedals-mounters-accessories_60505919225.html MicroWorks Alibaba] || 
 |- 
-| Pack of hall cable, connecting wire and power switch || 1 || 12.5 || https://wholesaler.alibaba.com/product-detail/factory-price-Self-balancing-unicycle-accessories_60429756487.html || 
+| Pack of hall cable, connecting wire and power switch || 1 || 12.5 || [https://wholesaler.alibaba.com/product-detail/factory-price-Self-balancing-unicycle-accessories_60429756487.html MicroWorks Alibaba] || 
 |- 
-| Inner tube 14 inches || 1 || 6 || https://wholesaler.alibaba.com/product-detail/2015-Wholesale-price-inner-tube-for_60234679006.html || 
+| Inner tube 14 inches || 1 || 6 || [https://wholesaler.alibaba.com/product-detail/2015-Wholesale-price-inner-tube-for_60234679006.html MicroWorks Alibaba] || 
 |- 
-| Tire 14 inches || 1 || 11 || https://wholesaler.alibaba.com/product-detail/14-inch-rubber-tire-for-single_60247961610.html || 
+| Tire 14 inches || 1 || 11 || [https://wholesaler.alibaba.com/product-detail/14-inch-rubber-tire-for-single_60247961610.html MicroWorks Alibaba] || 
 |- 
-| EUC 60V charger || 1 || 11 || http://wholesaler.alibaba.com/product-detail/Adapter-charger-for-unicycle-electric-electric_60239021919.html || 
+| EUC 60V charger || 1 || 11 || [http://wholesaler.alibaba.com/product-detail/Adapter-charger-for-unicycle-electric-electric_60239021919.html MicroWorks Alibaba] || 
 |- 
 | 8mm threaded shafts and 4 nuts || 1 || ~3 || can be found at cheap on local hardware stores || 
 |- 
