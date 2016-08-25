@@ -8,7 +8,7 @@ Video "EGG Electric Unicycle - promotion at Makerfaire Lisbon 2016": https://you
 Riding an EUC during the night is much more cool if it has lights (important for safety reasons!) but is is even more cool if the lights have color and they can work as a brake STOP light, increase the animation speed with the EUC speed, etc.
 
 = How to build =
-The MicroWorks 30B4 board have a Bluetooth module and the EUC information like speed, battery voltage e motor current is always sent out every 2ms, to the module, by UART. We can read the information at the TX pin of UART and use it for our needs.<br/>
+The MicroWorks 30B4 board have a Bluetooth module and the EUC information like speed, battery voltage e motor current is always sent out every 200ms, to the module, by UART. We can read the information at the TX pin of UART and use it for our needs.<br/>
 
 On this MOD I used an cheap Arduino Pro Mini to read and process the data from TX pin of UART. Then I controlled a cheap RGB LED strip model WS2812b with 15 RGB LEDs.<br/>
 
