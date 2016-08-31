@@ -30,25 +30,27 @@ Building our own Electric Unicycle have many advantages:
 * Save on price: you can build an high range EUC for the price of a lower range
 * Customize the colors
 
+== Motivations ==
+There are a few reasons that move us everyday on developing OpenSource technology and knowledge for Electric Unicycles. Our inspiration comes from many successful OpenSource projects like: Wikipedia; Linux; Arduino; RepRap.<br>
+<br>
+We have kids and we want to improve the world for them, the new generations - we really believe in reducing the CO2 emissions for a greener environment.
+
 = Mobile Bluetooth app =
 
-You can download the Android app here: [https://github.com/EGG-electric-unicycle/documentation/blob/master/apps/GotWay3.4.51-English_edition.apk?raw=true GotWay3.4.51-English_edition.apk]
+You can download the Android app and see screenshots [https://github.com/EGG-electric-unicycle/egg_app/releases here].
+
+This app should work with Electric Unicycles that uses the MicroWorks 30B4 controller board. It is OpenSource and [https://github.com/EGG-electric-unicycle/egg_app the sources are on Github].
 
 Main features of the app:<br>
-* Horizontal calibration of the wheel
-* 3 riding modes: Madden, Comfort and Soft
-* Real time battery state, speed, trip distance, battery voltage, motor current and control board temperature
-* Android phone vibration after a specific limit speed (very useful!)
+* Shows real time speed, trip distance and battery state
+* Advanced view shows also motor current, motor voltage and board temperature
 * Beep the EUC buzzer
+* Horizontal calibration of the wheel
+* Calibration of 3 riding modes: Madden, Comfort and Soft
 
-Screenshots:<br>
-[[https://github.com/EGG-electric-unicycle/documentation/blob/master/apps/GotWay3.4.51-English_edition-1.png]]
+[[https://cloud.githubusercontent.com/assets/147128/17609025/f6f14fc0-6028-11e6-9049-fef94533281d.png]]
 
-[[https://github.com/EGG-electric-unicycle/documentation/blob/master/apps/GotWay3.4.51-English_edition-2.png]]
-
-[[https://github.com/EGG-electric-unicycle/documentation/blob/master/apps/GotWay3.4.51-English_edition-3.png]]
-
-[[https://github.com/EGG-electric-unicycle/documentation/blob/master/apps/GotWay3.4.51-English_edition-4.png]]
+In alternative, you can also use this Android app (closed source): [https://github.com/EGG-electric-unicycle/documentation/blob/master/apps/GotWay3.4.51-English_edition.apk?raw=true GotWay3.4.51-English_edition.apk]
 
 = How to build the EGG electric unicycle =
 
