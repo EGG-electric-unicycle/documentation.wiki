@@ -46,7 +46,7 @@ Main features of the app:<br>
 * Horizontal calibration of the wheel
 * Calibration of 3 riding modes: Madden, Comfort and Soft
 
-Please read more page: [[EGG app]].
+Please read more on the page: [[EGG app]].<br>
 
 [[https://cloud.githubusercontent.com/assets/147128/18140590/205e1ce6-6fae-11e6-9f73-742421c3959f.png]]
 <br>
