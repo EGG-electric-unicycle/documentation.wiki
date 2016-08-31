@@ -36,10 +36,9 @@ There are a few reasons that move us everyday on developing OpenSource technolog
 We have kids and we want to improve the world for them, the new generations - we really believe in reducing the CO2 emissions for a greener environment.
 
 = Mobile Bluetooth app =
+You can download the Android app and see screenshots here: [[EGG app]].
 
-You can download the Android app and see screenshots [https://github.com/EGG-electric-unicycle/egg_app/releases here].
-
-This app should work with Electric Unicycles that uses the MicroWorks 30B4 controller board. It is OpenSource and [https://github.com/EGG-electric-unicycle/egg_app the sources are on Github].
+This app should work with Electric Unicycles that uses the MicroWorks 30B4 controller board. It is OpenSource and [https://github.com/EGG/releases here-electric-unicycle/egg_app the sources are on Github].
 
 Main features of the app:<br>
 * Shows real time speed, trip distance and battery state
@@ -49,8 +48,8 @@ Main features of the app:<br>
 * Calibration of 3 riding modes: Madden, Comfort and Soft
 
 [[https://cloud.githubusercontent.com/assets/147128/17609025/f6f14fc0-6028-11e6-9049-fef94533281d.png]]
-
-In alternative, you can also use this Android app (closed source): [https://github.com/EGG-electric-unicycle/documentation/blob/master/apps/GotWay3.4.51-English_edition.apk?raw=true GotWay3.4.51-English_edition.apk]
+<br>
+In alternative, you can also use this Android app (closed source): [https://github.com/EGG-electric-unicycle/documentation/blob/master/apps/GotWay3.4.51-English_edition.apk?raw=true GotWay3.4.51-English_edition.apk][https://github.com/EGG-elect
 
 = How to build the EGG electric unicycle =
 
