@@ -49,10 +49,9 @@ Main features of the app:<br>
 
 [[https://cloud.githubusercontent.com/assets/147128/18140590/205e1ce6-6fae-11e6-9f73-742421c3959f.png]]
 <br>
-In alternative, you can also use this Android app (closed source): [https://github.com/EGG-electric-unicycle/documentation/blob/master/apps/GotWay3.4.51-English_edition.apk?raw=true GotWay3.4.51-English_edition.apk][https://github.com/EGG-elect
+In alternative, you can also use this Android app (closed source): [https://github.com/EGG-electric-unicycle/documentation/blob/master/apps/GotWay3.4.51-English_edition.apk?raw=true GotWay3.4.51-English_edition.apk]
 
 = How to build the EGG electric unicycle =
-
 The first stable version of EGG EUC were achieved on Jun 2016.<br>
 The motor used is the [http://microworks.en.alibaba.com/ MicroWorks] 500W 30km/h 14" wheel, the board used is the MicroWorks 30B4 and the battery used is a generic electric unicycle pack of 60V. The mechanical parts like the pedals, pedals arms, nuts and bolts, tire and inner tube were all bought from MicroWorks.<br>
 The shell were designed using [http://www.freecadweb.org/ FreeCAD] software that is free and OpenSource. The shell were designed to be 3D printed (if you don't have a 3D printer, you can search on your town for an hacker space or such that may provide 3D printing services) and the sources files including the 3D printable files (STL) are available [https://github.com/EGG-electric-unicycle/shell/tree/release/v4.1 here on github].
