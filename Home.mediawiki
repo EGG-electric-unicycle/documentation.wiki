@@ -47,7 +47,7 @@ Main features of the app:<br>
 * Horizontal calibration of the wheel
 * Calibration of 3 riding modes: Madden, Comfort and Soft
 
-[[https://cloud.githubusercontent.com/assets/147128/17609025/f6f14fc0-6028-11e6-9049-fef94533281d.png]]
+[[https://cloud.githubusercontent.com/assets/147128/18140590/205e1ce6-6fae-11e6-9f73-742421c3959f.png]]
 <br>
 In alternative, you can also use this Android app (closed source): [https://github.com/EGG-electric-unicycle/documentation/blob/master/apps/GotWay3.4.51-English_edition.apk?raw=true GotWay3.4.51-English_edition.apk][https://github.com/EGG-elect
 
