@@ -1,5 +1,5 @@
 '''EGG Electric Unicycle''' is a DIY and OpenSource design that can be customized for specific needs (more batteries, powerful motor, lights, etc). Main characteristics of current version:
-* Max velocity up to 30km/h
+* Max velocity up to 30km/h (recommended 25km/h)
 * 2 battery packs making a total of 264W (range of 20kms on flat roads with a rider of 100kgs)
 * 500W motor, 14 inches wheel
 * Bluetooth for configuration and reading in real time the speed, current, board temperature, etc
@@ -36,7 +36,7 @@ There are a few reasons that move us everyday on developing OpenSource technolog
 We have kids and we want to improve the world for them, the new generations - we really believe in reducing the CO2 emissions for a greener environment.
 
 = Mobile Bluetooth app =
-You can download the [[https://github.com/EGG-electric-unicycle/egg_app/releases Android EGG app here]].<br>
+You can download the [https://github.com/EGG-electric-unicycle/egg_app/releases EGG app here].<br>
 This app should work with Electric Unicycles that uses the MicroWorks 30B4 controller board.<br>
 
 Main features of the app:<br>
@@ -51,6 +51,8 @@ Please read more on the page: [[EGG app]].<br>
 [[https://cloud.githubusercontent.com/assets/147128/18140590/205e1ce6-6fae-11e6-9f73-742421c3959f.png]]
 <br>
 In alternative, you can also use this Android app (closed source): [https://github.com/EGG-electric-unicycle/documentation/blob/master/apps/GotWay3.4.51-English_edition.apk?raw=true GotWay3.4.51-English_edition.apk]
+
+If you don't have an Android, you can try http://www.memuplay.com/ , requires a PC with Bluetooth.
 
 = How to build the EGG electric unicycle =
 The first stable version of EGG EUC were achieved on Jun 2016.<br>
@@ -89,4 +91,3 @@ If you have questions, please [http://forum.electricunicycle.org/topic/2906-egg-
 |- 
 | TOTAL || $364.5 || - || - || 
 |}
-
