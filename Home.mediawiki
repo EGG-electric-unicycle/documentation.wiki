@@ -34,7 +34,7 @@ Building our own Electric Unicycle have many advantages:
 There are a few reasons that move us everyday on developing OpenSource technology and knowledge for Electric Unicycles. Our inspiration comes from many successful OpenSource projects like: Wikipedia; Linux; Arduino; RepRap.<br>
 <br>
 We have kids and we want to improve the world for them, the new generations - we really believe in reducing the CO2 emissions for a greener environment.
-
+https://www.youtube.com/watch?v=PlFdzBimiA4
 = Mobile Bluetooth app =
 You can download the [https://github.com/EGG-electric-unicycle/egg_app/releases EGG app here].<br>
 This app should work with Electric Unicycles that uses the MicroWorks 30B4 controller board.<br>
@@ -47,10 +47,11 @@ Main features of the app:<br>
 * Calibration of 3 riding modes: Madden, Comfort and Soft
 
 Please read more on the page: [[EGG app]].<br>
-
-[[https://cloud.githubusercontent.com/assets/147128/18140590/205e1ce6-6fae-11e6-9f73-742421c3959f.png]]
 <br>
-In alternative, you can also use this Android app (closed source): [https://github.com/EGG-electric-unicycle/documentation/blob/master/apps/GotWay3.4.51-English_edition.apk?raw=true GotWay3.4.51-English_edition.apk]
+Video showing the EGG app: https://youtu.be/PlFdzBimiA4<br/>
+[[http://img.youtube.com/vi/PlFdzBimiA4/0.jpg]]<br>
+<br>
+In alternative, you can also use this Android app (closed source): [https://github.com/EGG-electric-unicycle/documentation/blob/master/apps/GotWay3.4.51-English_edition.apk?raw=true GotWay3.4.51-English_edition.apk]<br>
 
 If you don't have an Android, you can try http://www.memuplay.com/ , requires a PC with Bluetooth.
 
