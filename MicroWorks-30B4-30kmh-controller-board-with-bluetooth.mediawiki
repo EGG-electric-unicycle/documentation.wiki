@@ -2,6 +2,10 @@ This 30B4 board from MicroWorks is really "clean" and simple, which makes it ver
 
 Also the bluetooth communication data is well known and thanks to that there are a few apps available, including OpenSource ones like the [[EGG app]].
 
+Picture of the board (missing some headers plastic parts, the microcontroller and the bluetooth module):<br>
+[[https://github.com/EGG-electric-unicycle/documentation/raw/master/MicroWorks-30B4-high_res_01-20percent.jpg]]<br>
+Download [https://github.com/EGG-electric-unicycle/documentation/raw/master/MicroWorks-30B4-high_res_01.jpg high resolution photo here].
+
 = Schematic =
 * Seller MicroWorks: http://microworks.en.alibaba.com/
 * Product page: http://wholesaler.alibaba.com/product-detail/2016-balance-scooter-controller-Motherboard-with_60376493987.html
@@ -15,6 +19,14 @@ Active component list:
 * 2x XL7005A SMPS Max 80v input Output can be adjusted 1 is used to produce 15-20v for Gate driver IC's The other most likely produces 5-12v for Current sensors or maybe just the 1117 to produce 3.3v with minimal losses.
 * 1x Invensense MPU6050 (needs no introduction) 6Axis Accel/Gyro with nifity build in filtering
 * 1x STM32F103C8T6 ARM microcontroller
+
+== Header pins ==
+
+The next pictures show the labels according to the previous schematic.<br>
+
+[[https://github.com/EGG-electric-unicycle/documentation/raw/master/MicroWorks-30B4-headers_01-labels.png]]
+
+[[https://github.com/EGG-electric-unicycle/documentation/raw/master/MicroWorks-30B4-headers_02-labels.png]]
 
 = Bluetooth / UART signals =
 The board is always sending data about the board voltage, motor speed, motor current, etc. The baud rate is 115200 bits/s.
