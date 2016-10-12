@@ -11,6 +11,8 @@ Main features of the app:<br>
 
 Video showing the EGG app: https://youtu.be/PlFdzBimiA4<br/>
 [[http://img.youtube.com/vi/PlFdzBimiA4/0.jpg]]<br>
+<br>
+[https://github.com/EGG-electric-unicycle/documentation/wiki/EGG-app For issues and suggestions, please add them here].<br>
 
 = Motivations =
 There are a few reasons that move us everyday on developing OpenSource technology and knowledge for Electric Unicycles. Our inspiration comes from many successful OpenSource projects like: Wikipedia; Linux; Arduino; RepRap.<br>
