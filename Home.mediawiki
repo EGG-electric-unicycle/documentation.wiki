@@ -4,7 +4,7 @@
 * 500W motor, 14 inches wheel
 * Bluetooth for configuration and reading in real time the speed, current, board temperature, etc
 
-Video promotional: https://www.youtube.com/watch?v=2dLySbCUke8<br/>
+Promotional video: https://www.youtube.com/watch?v=2dLySbCUke8<br/>
 [[http://img.youtube.com/vi/2dLySbCUke8/0.jpg]]
 
 Video "EGG Electric Unicycle - promotion at Makerfaire Lisbon 2016": https://youtu.be/KW8zMBRCQFs<br/>
@@ -18,7 +18,7 @@ Video showing the EGG EUC with the RGB LED strip: https://youtu.be/GVwIKUGX1u8<b
 
 NOTES
 * if you prefer to buy a ready EUC, you can buy from MicroWorks a model that (may) have the same motor, control board and battery packs: https://wholesaler.alibaba.com/product-detail/Promotional-340-680wh-battery-GEEKWHEEL-DIY_60490047653.html
-* there are other alternative 3D print designs like this one from MattJ: http://www.thingiverse.com/thing:1723980 - See here a video: https://www.youtube.com/watch?v=UAJHFsctif8<br>
+* there are other alternative 3D print designs like this one from MattJ (source files: https://github.com/EGG-electric-unicycle/shell_MattJ): http://www.thingiverse.com/thing:1723980 - See here a video: https://www.youtube.com/watch?v=UAJHFsctif8<br>
 [[http://img.youtube.com/vi/UAJHFsctif8/0.jpg]]
 
 = Philosophy =
