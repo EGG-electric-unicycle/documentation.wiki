@@ -45,6 +45,7 @@ Main features of the app:<br>
 * Beep the EUC buzzer
 * Horizontal calibration of the wheel
 * Calibration of 3 riding modes: Madden, Comfort and Soft
+Alerts on the user smartphone for defined value of velocity, battery level or board temperature
 
 Please read more on the page: [[EGG app]].<br>
 <br>
