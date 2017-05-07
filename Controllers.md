@@ -9,7 +9,7 @@ Picture of a EUC controller electronic board:
 ![](https://raw.githubusercontent.com/generic-electric-unicycle/documentation/master/images/controller/generic_b/DSC01730.JPG.b9f36f1ddf970ed10bfcb0ea8882c24d.JPG)
 
 See also information about other generic EUC controller boards:
-* [MicroWorks 30B4 30km/h controller board with bluetooth](MicroWorks-30B4---30km-h-controller-board-with-bluetooth)
+* [MicroWorks 30B4 30km/h controller board with bluetooth](MicroWorks-30B4-30kmh-controller-board-with-bluetooth)
 * [Controller with GD32F130 microcontroller](Generic-EUC---GD32F130-microcontroller)
 
 ## Pictures of electrical signals
