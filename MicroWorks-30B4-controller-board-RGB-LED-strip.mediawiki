@@ -23,7 +23,7 @@ The following picture shows the final assembly on the EGG EUC, including the WS2
 
 Please find the firmware for the Arduino here: https://github.com/EGG-electric-unicycle/RGB_LED_bar/blob/master/RGB_led_bar/RGB_led_bar.ino
 
-You can see more information about the MicroWorks 30B4 controller board here: [[MicroWorks-30B4---30km-h-controller-board-with-bluetooth]]
+You can see more information about the MicroWorks 30B4 controller board here: [[MicroWorks-30B4-30kmh-controller-board-with-bluetooth]]
 
 == Part list ==
 {| 
