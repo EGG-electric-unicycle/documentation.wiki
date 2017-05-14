@@ -1,3 +1,9 @@
+PLEASE NOTE: MicroWorks website on Alibaba is currently closed. I contacted Mr. Lee from MicroWorks and got an answer saying they will re-arrange their website in Alibaba in June 2017. Anyone can contact him to buy the components, on skype or whatsapp:
+- 0086-136 6042 4065  ( whatsapp )
+- Skype:  lizhigang540
+
+---
+
 '''EGG Electric Unicycle''' is a DIY and OpenSource design that can be customized for specific needs (more batteries, powerful motor, lights, etc). Main characteristics of current version:
 * Max velocity up to 30km/h (recommended 25km/h)
 * 2 battery packs making a total of 264W (range of 20kms on flat roads with a rider of 100kgs)
