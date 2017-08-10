@@ -17,6 +17,7 @@ Video "EGG Electric Unicycle - promotion at Makerfaire Lisbon 2016": https://you
 [[http://img.youtube.com/vi/KW8zMBRCQFs/0.jpg]]
 <br/>
 We won a prize with EGG EUC for "One of the best Maker projects of Makerfaire Lisbon 2016".
+Timelapse of assembly of EGG Electric Unicycle : https://www.youtube.com/watch?v=FWm6CqdjT_s
 
 MOD to add RGB LED strip to EGG EUC - read more here: [[MicroWorks-30B4-controller-board-RGB-LED-strip]]<br/>
 Video showing the EGG EUC with the RGB LED strip: https://youtu.be/GVwIKUGX1u8<br/>
